@@ -11,13 +11,15 @@ Descargador de audio de YouTube a **WAV** o **MP3** con reproductor propio, para
 
 ## Descargas
 
-Ve a **[Releases](../../releases/latest)** y descarga:
+Pulsa el archivo y luego el botón de descarga (↓) arriba a la derecha:
 
 | Archivo | Para |
 |---|---|
-| `SoundGrab-Setup-1.2.2.exe` | Instalador para Windows 10/11 (64 bits). Incluye el manual. |
-| `SoundGrab-Manual-1.2.2.pdf` | Manual de uso con capturas |
-| `SoundGrab-1.2.0.apk` | Android |
+| [SoundGrab-Setup-1.2.2.exe](descargas/SoundGrab-Setup-1.2.2.exe) | Instalador para Windows 10/11 (64 bits). Incluye el manual. |
+| [SoundGrab-Manual-1.2.2.pdf](descargas/SoundGrab-Manual-1.2.2.pdf) | Manual de uso con capturas |
+| [SoundGrab-1.2.0.apk](descargas/SoundGrab-1.2.0.apk) | Android |
+
+Enlace directo al instalador: https://github.com/nativedu2/SoundGrab/raw/main/descargas/SoundGrab-Setup-1.2.2.exe
 
 ### Instalar en Windows
 
@@ -33,7 +35,7 @@ Descarga el APK en el móvil, ábrelo y permite instalar aplicaciones de origen 
 
 ## Manual
 
-[docs/SoundGrab-Manual-1.2.2.pdf](docs/SoundGrab-Manual-1.2.2.pdf)
+[descargas/SoundGrab-Manual-1.2.2.pdf](descargas/SoundGrab-Manual-1.2.2.pdf)
 
 ## Aviso
 
