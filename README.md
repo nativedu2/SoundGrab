@@ -1,46 +1,47 @@
-# SoundGrab
+<p align="center"><img src="docs/img/portada.jpg" width="100%" alt="SoundGrab: tu música en WAV o MP3, con reproductor y letra sincronizada"></p>
 
-Descargador de audio de YouTube a **WAV** o **MP3** con reproductor propio, para **Windows** y **Android**.
+<h1 align="center">SoundGrab</h1>
 
-- Descarga vídeos sueltos o playlists enteras (WAV sin pérdidas o MP3 hasta 320 kbps)
-- Biblioteca con portadas y **listas de reproducción** (pasa canciones de una lista a otra)
-- **Reproductor**: aleatorio, repetir, mini‑reproductor y teclas multimedia
-- **Letra sincronizada** que avanza con la canción (LRCLIB)
-- Búsqueda de **tablaturas de guitarra** (Songsterr, Ultimate Guitar)
-- Guarda las canciones en **Google Drive**
+<p align="center">Guarda el audio de YouTube en WAV o MP3 y escúchalo en su propio reproductor, con la letra avanzando al ritmo de la canción.</p>
 
-## Descargas
+<p align="center">
+  <a href="https://github.com/nativedu2/SoundGrab/raw/main/descargas/SoundGrab-Setup-1.2.2.exe"><img src="https://img.shields.io/badge/Descargar_para_Windows-1.2.2-e0357a?style=for-the-badge" alt="Descargar para Windows"></a>
+  <a href="https://github.com/nativedu2/SoundGrab/raw/main/descargas/SoundGrab-1.2.0.apk"><img src="https://img.shields.io/badge/Descargar_para_Android-1.2.0-7b3fe4?style=for-the-badge" alt="Descargar para Android"></a>
+</p>
 
-Pulsa el archivo y luego el botón de descarga (↓) arriba a la derecha:
+<p align="center"><a href="descargas/SoundGrab-Manual-1.2.2.pdf">Manual con capturas (PDF)</a></p>
 
-| Archivo | Para |
+## Qué hace
+
+| | |
 |---|---|
-| [SoundGrab-Setup-1.2.2.exe](descargas/SoundGrab-Setup-1.2.2.exe) | Instalador para Windows 10/11 (64 bits). Incluye el manual. |
-| [SoundGrab-Manual-1.2.2.pdf](descargas/SoundGrab-Manual-1.2.2.pdf) | Manual de uso con capturas |
-| [SoundGrab-1.2.0.apk](descargas/SoundGrab-1.2.0.apk) | Android |
+| **Descargas** | Un vídeo suelto o una lista entera, en WAV sin pérdidas o en MP3 de hasta 320 kbps. |
+| **Biblioteca** | Todas tus canciones con portada, artista, duración y formato. |
+| **Listas** | Agrupa canciones y pásalas de una lista a otra. |
+| **Reproductor** | Aleatorio, repetir, minirreproductor y teclas multimedia. |
+| **Letra sincronizada** | Se resalta la línea que suena. Pulsa otra para saltar a ella. |
+| **Tablaturas** | Busca la tablatura de guitarra en Songsterr o Ultimate Guitar. |
+| **Google Drive** | Guarda tus canciones en tu Drive y libera espacio en el equipo. |
 
-Enlace directo al instalador: https://github.com/nativedu2/SoundGrab/raw/main/descargas/SoundGrab-Setup-1.2.2.exe
+## Cómo es
 
-### Instalar en Windows
+| | |
+|---|---|
+| ![Página de descarga](docs/img/descargar.jpg)<br>**Descargar:** pega el enlace y elige WAV o MP3. | ![Biblioteca de canciones](docs/img/biblioteca.jpg)<br>**Biblioteca:** tu música y tus listas. |
+| ![Reproductor](docs/img/reproductor.jpg)<br>**Reproductor** con portada y controles. | ![Letra sincronizada](docs/img/letra.jpg)<br>**Letra** que avanza con la canción. |
 
-1. Descarga y abre `SoundGrab-Setup-1.2.2.exe`.
-2. Si Windows muestra «Windows protegió su PC», pulsa **Más información** › **Ejecutar de todas formas** (el programa no está firmado con un certificado de pago).
-3. Sigue el asistente. No necesita permisos de administrador.
+## Instalar
 
-La primera vez descarga sus componentes (yt-dlp, ffmpeg y deno, unos 200 MB).
+**Windows 10 u 11 (64 bits).** Abre `SoundGrab-Setup-1.2.2.exe` y sigue el asistente; no necesita permisos de administrador. Si Windows muestra «Windows protegió su PC», pulsa **Más información** y después **Ejecutar de todas formas**: aparece porque el programa no lleva un certificado de pago. La primera vez descarga sus componentes (unos 200 MB).
 
-### Instalar en Android
+**Android.** Descarga la APK en el móvil, ábrela y permite instalar aplicaciones de origen desconocido si te lo pide.
 
-Descarga el APK en el móvil, ábrelo y permite instalar aplicaciones de origen desconocido si te lo pide.
+## Uso responsable
 
-## Manual
+SoundGrab es para uso personal. Descarga solo contenido que tengas derecho a guardar.
 
-[descargas/SoundGrab-Manual-1.2.2.pdf](descargas/SoundGrab-Manual-1.2.2.pdf)
+## Créditos
 
-## Aviso
+Desarrollado por **[nativedu2](https://github.com/nativedu2)** y **43aye3**.
 
-Pensado para uso personal. Descarga solo contenido que tengas derecho a guardar.
-
-## Licencias de terceros
-
-raylib (zlib), cJSON (MIT), Inter (SIL OFL 1.1), yt-dlp (Unlicense), FFmpeg (GPL), Deno (MIT), NewPipeExtractor (GPL‑3.0), Media3/ExoPlayer (Apache 2.0). yt-dlp, FFmpeg y Deno no se incluyen: la app de Windows los descarga en el primer uso.
+Usa raylib (zlib), cJSON (MIT), Inter (SIL OFL 1.1), yt-dlp (Unlicense), FFmpeg (GPL), Deno (MIT), NewPipeExtractor (GPL-3.0) y Media3/ExoPlayer (Apache 2.0). yt-dlp, FFmpeg y Deno no van incluidos: la versión de Windows los descarga en el primer uso.
