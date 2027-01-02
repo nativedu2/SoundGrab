@@ -9,7 +9,7 @@
   <a href="https://github.com/nativedu2/SoundGrab/raw/main/descargas/SoundGrab-1.2.0.apk"><img src="https://img.shields.io/badge/Descargar_para_Android-1.2.0-7b3fe4?style=for-the-badge" alt="Descargar para Android"></a>
 </p>
 
-<p align="center"><a href="descargas/SoundGrab-Manual-1.2.2.pdf">Manual con capturas (PDF)</a></p>
+<p align="center"><a href="https://nativedu2.github.io/SoundGrab/">Página web</a> · <a href="descargas/SoundGrab-Manual-1.2.2.pdf">Manual con capturas (PDF)</a></p>
 
 ## Qué hace
 
